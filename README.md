@@ -2,7 +2,7 @@
 
 **Passionate Data Scientist | AI & ML Innovator | Cloud-Native AI Solutions Architect**
 
-I’m a BTech student specializing in Artificial Intelligence & Data Science, building scalable AI systems that bridge research and real-world applications. My work focuses on machine learning, neural networks, cloud integration, and AI-driven web applications — empowering users through data-centric innovation.
+I’m specializing in Artificial Intelligence & Data Science, building scalable AI systems that bridge research and real-world applications. My work focuses on machine learning, neural networks, cloud integration, and AI-driven web applications — empowering users through data-centric innovation.
 
 ---
 
